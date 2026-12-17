@@ -1,0 +1,4 @@
+﻿Phương pháp tiền xử lý,CV Accuracy,CV Precision,CV Recall,CV F1-score,CV ROC-AUC
+Không chuẩn hóa (Raw + SimpleImputer),0.6248,0.5558,0.2447,0.3308,0.586
+StandardScaler (Z-score),0.6248,0.5558,0.2447,0.3308,0.586
+"MinMaxScaler ([0, 1])",0.6248,0.5558,0.2447,0.3308,0.586

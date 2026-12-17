@@ -1,0 +1,6 @@
+﻿Chỉ số,Giá trị,Phần trăm (%)
+Accuracy,0.5793,57.93
+Precision (Lớp 1),0.4655,46.55
+Recall (Lớp 1),0.5273,52.73
+F1-score (Lớp 1),0.4945,49.45
+ROC-AUC,0.5825,58.25
